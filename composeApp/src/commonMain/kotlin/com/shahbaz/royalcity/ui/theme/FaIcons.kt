@@ -12,8 +12,13 @@ object FaIcons {
     const val Moon = "\uf186"
     const val Menu = "\uf0c9"
     const val Close = "\uf00d"
-    const val ArrowRight = "\uf061"
+    const val ArrowRight = "\uf178"
     const val Phone = "\uf879"
+    const val LocationPin = "\uf3c5"
+    const val Guests = "\uf0c0"
+    const val Bedroom = "\uf236"
+    const val Bathroom = "\uf2cd"
+    const val Area = "\uf545"
 }
 
 @Composable

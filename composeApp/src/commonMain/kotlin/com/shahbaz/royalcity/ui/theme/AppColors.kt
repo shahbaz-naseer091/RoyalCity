@@ -1,6 +1,8 @@
 package com.shahbaz.royalcity.ui.theme
 
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
 
 data class AppColors(
     val background: Color,
@@ -55,3 +57,4 @@ val LightColors = AppColors(
     buttonPrimaryText = ButtonPrimaryTextLight,
     buttonGhostBorder = BorderLight,
 )
+
