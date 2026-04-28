@@ -19,6 +19,11 @@ object FaIcons {
     const val Bedroom = "\uf236"
     const val Bathroom = "\uf2cd"
     const val Area = "\uf545"
+    const val Seafront = "\uf773"
+    const val PetFriendly = "\uf1b0"
+    const val ElectricCar = "\uf5e4"
+    const val Fitness = "\uf44b"
+    const val Email = "\uf0e0"
 }
 
 @Composable

@@ -15,8 +15,18 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import com.shahbaz.royalcity.data.sample.sampleRegions
+import com.shahbaz.royalcity.data.sample.sampleSpecialities
 import com.shahbaz.royalcity.data.sample.sampleVillas
 import com.shahbaz.royalcity.ui.components.TopBar
+import com.shahbaz.royalcity.ui.screens.home.about.AboutSection
+import com.shahbaz.royalcity.ui.screens.home.bespoke.BespokeStaysSection
+import com.shahbaz.royalcity.ui.screens.home.contact.ContactSection
+import com.shahbaz.royalcity.ui.screens.home.footer.FooterSection
+import com.shahbaz.royalcity.ui.screens.home.host.BecomeHostSection
+import com.shahbaz.royalcity.ui.screens.home.regions.OurRegionsSection
+import com.shahbaz.royalcity.ui.screens.home.signature.SignatureStaysSection
+import com.shahbaz.royalcity.ui.screens.home.specialities.PropertySpecialitiesSection
 import com.shahbaz.royalcity.ui.theme.LocalAppColors
 import com.shahbaz.royalcity.ui.theme.LocalDarkMode
 import com.shahbaz.royalcity.ui.theme.RoyalCityTheme
@@ -35,8 +45,6 @@ fun HomeScreenContent(
     Box(
         modifier = Modifier.fillMaxSize().background(mainBackgroundColor).statusBarsPadding()
     ) {
-
-        Box(modifier = Modifier.fillMaxSize().padding(horizontal = 8.dp).background(colors.navBar))
 
         Column(
             modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState())
@@ -63,6 +71,43 @@ fun HomeScreenContent(
             )
 
 
+            OurRegionsSection(
+                modifier = Modifier.fillMaxSize().padding(vertical = 16.dp, horizontal = 16.dp),
+                regions = sampleRegions,
+                onRegionClick = { region -> /* TODO: navigate to region villas screen */ },
+            )
+
+
+            PropertySpecialitiesSection(
+                modifier = Modifier.fillMaxSize().padding(vertical = 16.dp, horizontal = 16.dp),
+                specialities = sampleSpecialities,
+                onSpecialityClick = { speciality -> /* TODO: navigate to filtered villas by speciality */ },
+            )
+
+            BecomeHostSection(
+                modifier = Modifier.fillMaxSize().padding(vertical = 16.dp, horizontal = 16.dp),
+                onJoinToday = { /* TODO: navigate to host registration screen */ }
+            )
+
+            AboutSection(
+                modifier = Modifier.fillMaxSize().padding(vertical = 16.dp, horizontal = 16.dp),
+                onLearnMore = { /* TODO: navigate to about us screen */ }
+            )
+
+            ContactSection(
+                modifier = Modifier.fillMaxSize().padding(vertical = 16.dp, horizontal = 16.dp),
+                onSend = { name, email, message ->
+                    /* TODO: handle form submission */
+                },
+            )
+
+            FooterSection(
+                modifier = Modifier.fillMaxSize().padding(top = 16.dp),
+                onHomeClick = { /* TODO: scroll to top or navigate home */ },
+                onTermsClick = { /* TODO: navigate to terms and conditions screen */ },
+                onContactClick = { /* TODO: navigate to contact screen */ },
+                onNotesClick = { /* TODO: navigate to notes screen */ }
+            )
         }
     }
 }

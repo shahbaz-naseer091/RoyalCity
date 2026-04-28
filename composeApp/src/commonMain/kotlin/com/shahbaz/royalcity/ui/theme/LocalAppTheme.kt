@@ -4,4 +4,4 @@ import androidx.compose.runtime.compositionLocalOf
 
 val LocalDarkMode = compositionLocalOf { true }
 
-val LocalAppColors = compositionLocalOf { LightColors }
+val LocalAppColors = compositionLocalOf { DarkColors }

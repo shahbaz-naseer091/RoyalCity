@@ -1,8 +1,6 @@
 package com.shahbaz.royalcity.ui.theme
 
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.unit.Dp
-import androidx.compose.ui.unit.dp
 
 data class AppColors(
     val background: Color,
@@ -17,9 +15,14 @@ data class AppColors(
     val accentSurface: Color,
     val tagBorder: Color,
     val tagBg: Color,
+    val regionsBackground: Color,
     val buttonPrimaryBg: Color,
     val buttonPrimaryText: Color,
     val buttonGhostBorder: Color,
+    val specialityIcon: Color,
+    val specialityIconBg : Color,
+    val specialityCardBg : Color
+
 )
 
 val DarkColors = AppColors(
@@ -34,10 +37,14 @@ val DarkColors = AppColors(
     accent = AccentDark,
     accentSurface = AccentSurfaceDark,
     tagBorder = BorderDark,
-    tagBg = TagBg,
+    tagBg = TagBgDark,
+    regionsBackground = regionsBackgroundDark,
     buttonPrimaryBg = ButtonPrimaryBgDark,
     buttonPrimaryText = ButtonPrimaryTextDark,
     buttonGhostBorder = BorderDark,
+    specialityIcon = SpecialityIconDark,
+    specialityIconBg = SpecialityIconBgDark,
+    specialityCardBg = SpecialityCardBgDark
 )
 
 val LightColors = AppColors(
@@ -52,9 +59,13 @@ val LightColors = AppColors(
     accent = AccentLight,
     accentSurface = AccentSurfaceLight,
     tagBorder = BorderLight,
-    tagBg = TagBg,
+    tagBg = TagBgDark,
+    regionsBackground = regionsBackgroundLight,
     buttonPrimaryBg = ButtonPrimaryBgLight,
     buttonPrimaryText = ButtonPrimaryTextLight,
     buttonGhostBorder = BorderLight,
+    specialityIcon = SpecialityIconLight,
+    specialityIconBg = SpecialityIconBgLight,
+    specialityCardBg = SpecialityCardBgLight
 )
 

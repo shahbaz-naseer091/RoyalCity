@@ -1,4 +1,4 @@
-package com.shahbaz.royalcity.ui.screens.home
+package com.shahbaz.royalcity.ui.screens.home.signature
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement

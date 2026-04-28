@@ -1,4 +1,4 @@
-package com.shahbaz.royalcity.ui.screens.home
+package com.shahbaz.royalcity.ui.screens.home.bespoke
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
@@ -9,40 +9,25 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import com.shahbaz.royalcity.ui.theme.LocalAppColors
-import com.shahbaz.royalcity.ui.theme.RoyalCityTheme
 
-@Composable
-fun PriceBadge(
-    modifier: Modifier = Modifier,
-    price: String,
-) {
+@Composable fun BespokeStaysTag() {
     val colors = LocalAppColors.current
 
     Box(
-        modifier = modifier
-            .background(colors.background)
+        modifier = Modifier
+            .clip(RoundedCornerShape(4.dp))
+            .background(colors.tagBg)
             .padding(horizontal = 12.dp, vertical = 6.dp)
     ) {
         Text(
-            text = "From $price / Day",
+            text = "BESPOKE STAYS",
             style = MaterialTheme.typography.labelSmall,
-            color = colors.accent,
-            fontWeight = FontWeight.SemiBold
-        )
-    }
-}
-
-@Composable
-@Preview
-fun PriceBadgePreview() {
-    RoyalCityTheme {
-        PriceBadge(
-            modifier = Modifier,
-            price = ""
+            letterSpacing = 2.sp,
+            color = Color.White
         )
     }
 }

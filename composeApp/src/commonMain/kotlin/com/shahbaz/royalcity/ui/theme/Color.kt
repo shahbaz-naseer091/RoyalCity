@@ -3,12 +3,12 @@ package com.shahbaz.royalcity.ui.theme
 import androidx.compose.ui.graphics.Color
 
 // Backgrounds
-val mainBackground = Color(0xFFDFE3F2)
+val mainBackground = Color(0xFFF8FAFC)
 val BackgroundDark = Color(0xFF1A1614)
-val BackgroundLight = Color(0xFFF8F6F3)
+val BackgroundLight = Color(0xFFFFFFFF)
 
 // Surface (cards, stat boxes)
-val SurfaceDark = Color(0xFF2A2220)
+val SurfaceDark = Color(0xFF151515)
 val SurfaceLight = Color(0xFFFFFFFF)
 
 // Nav bar
@@ -46,4 +46,20 @@ val ButtonPrimaryBgLight = Color(0xFF1A1614)
 val ButtonPrimaryTextDark = Color(0xFF1A1614)
 val ButtonPrimaryTextLight = Color(0xFFF3EFE7)
 
-val TagBg = Color(0x33F3EFE7)
+val TagBgDark = Color(0x33F3EFE7)
+val TagBgLight = Color(0x33F3EFE7)
+
+val regionsBackgroundDark = Color(0xFF1F1A17)
+
+val regionsBackgroundLight = Color(0xFFF5EFE6)
+
+val SpecialityIconDark = Color(0xFFA8BFDC)
+val SpecialityIconLight = Color(0xFF232933)
+
+val SpecialityIconBgDark = Color(0xFF232933)
+val SpecialityIconBgLight = Color(0xFFE5ECF6)
+
+val SpecialityCardBgDark = Color(0xFF151515)
+val SpecialityCardBgLight = Color(0xFFF8FAFC)
+
+

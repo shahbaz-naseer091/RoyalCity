@@ -1,4 +1,4 @@
-package com.shahbaz.royalcity.ui.screens.home
+package com.shahbaz.royalcity.ui.screens.home.villa
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Column
@@ -25,7 +25,7 @@ fun VillaCard(
     Column(
         modifier = modifier
             .shadow(
-                elevation = if (isDarkMode) 16.dp else 8.dp,
+                elevation = if (!isDarkMode) 16.dp else 0.dp,
                 ambientColor = ambientColor,
                 spotColor = spotColor
             )

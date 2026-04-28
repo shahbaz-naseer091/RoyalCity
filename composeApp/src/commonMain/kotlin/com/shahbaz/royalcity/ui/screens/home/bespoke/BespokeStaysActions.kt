@@ -1,4 +1,4 @@
-package com.shahbaz.royalcity.ui.screens.home
+package com.shahbaz.royalcity.ui.screens.home.bespoke
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable

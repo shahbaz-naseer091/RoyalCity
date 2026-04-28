@@ -1,4 +1,4 @@
-package com.shahbaz.royalcity.ui.screens.home
+package com.shahbaz.royalcity.ui.screens.home.regions
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
@@ -14,20 +14,21 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.shahbaz.royalcity.ui.theme.LocalAppColors
 
-@Composable fun BespokeStaysTag() {
+@Composable fun PropertiesCountBadge(count: Int) {
+
     val colors = LocalAppColors.current
 
     Box(
         modifier = Modifier
             .clip(RoundedCornerShape(4.dp))
             .background(colors.tagBg)
-            .padding(horizontal = 12.dp, vertical = 6.dp)
+            .padding(horizontal = 10.dp, vertical = 4.dp)
     ) {
         Text(
-            text = "BESPOKE STAYS",
+            text = "$count PROPERTIES",
             style = MaterialTheme.typography.labelSmall,
-            letterSpacing = 2.sp,
-            color = Color.White
+            color = Color.White,
+            letterSpacing = 1.5.sp
         )
     }
 }

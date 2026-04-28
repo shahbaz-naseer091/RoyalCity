@@ -1,4 +1,4 @@
-package com.shahbaz.royalcity.ui.screens.home
+package com.shahbaz.royalcity.ui.screens.home.signature
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -9,6 +9,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.shahbaz.royalcity.domain.model.Villa
+import com.shahbaz.royalcity.ui.screens.home.villa.VillaCard
 import com.shahbaz.royalcity.ui.theme.RoyalCityTheme
 
 @Composable
